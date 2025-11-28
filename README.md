@@ -1,63 +1,19 @@
-# Hi there 👋, I'm Jatin
+# Hi, I'm Jatin Tyagi 👋 
+Data Scientist | React Developer
 
-I'm a **Full-Stack Developer** and **Data Scientist** passionate about building modern web applications and solving real-world problems with data.  
 
----
+### 🚀 About Me
+- 🔍 Interested in Data Science, Machine Learning, and Problem Solving
+- 💻 Learning full-stack development (React, Node.js, etc.)
+- 🎯 Goal: Build strong technical + analytical skills
 
-## 🔭 Current Focus
-- Developing **full-stack web applications** with React.js, Node.js, and SQL  
-- Building **data science and machine learning projects** in Python  
-- Learning **advanced machine learning, NLP, and data visualization**  
-
----
-
-## 💻 Tech Stack
-
-### Frontend
-- React.js, HTML5, CSS3, JavaScript  
-- Tailwind CSS / Bootstrap  
-
-### Backend
-- Node.js, Express.js  
-- REST APIs and JWT authentication  
-
-### Database
-- MySQL, PostgreSQL  
-
-### Data Science
-- Python, Pandas, NumPy, Scikit-learn  
-- Matplotlib, Seaborn, Plotly  
-
-### Other Tools
-- Git, GitHub, VSCode, Postman, Docker  
 
 ---
 
-## 📂 Projects & Work
-- **Personal Finance Tracker** – Full-stack web app to manage income and expenses  
-- **E-commerce Platform** – Product catalog, cart, and checkout system  
-- **Customer Segmentation** – ML project for clustering customers in Python  
-- **Sentiment Analysis** – Classifying text data using NLP techniques  
+### 🛠️ Tech Stack
+**Languages:** Python, JavaScript, C  
+**Data Tools:** Pandas, NumPy, Matplotlib  
+**Web:** React, Node.js, HTML, CSS  
+**Other:** Git, GitHub, VS Code
 
 ---
-
-## 📈 GitHub Stats
-![Jatin's GitHub stats](https://github-readme-stats.vercel.app/api?username=jatin-tyagi-1&show_icons=true&theme=radical)
-
----
-
-## 🌱 Currently Learning
-- Advanced **Deep Learning (PyTorch/TensorFlow)**  
-- Data visualization dashboards with Python  
-- API integration and deployment using cloud platforms  
-
----
-
-## 📫 Connect with Me
-- LinkedIn: [linkedin.com/in/yourprofile](https://linkedin.com/in/yourprofile)  
-- Email: `email@example.com`  
-
----
-
-## ⚡ Fun Fact
-I love exploring **data trends**, experimenting with **new technologies**, and building projects that combine **code and data insights**.
